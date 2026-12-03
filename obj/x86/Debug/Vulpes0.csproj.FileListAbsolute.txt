@@ -1,0 +1,10 @@
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\bin\x86\Debug\СервисМероприятий.accdb
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\bin\x86\Debug\СервисМероприятий.exe.config
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\bin\x86\Debug\СервисМероприятий.exe
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\bin\x86\Debug\СервисМероприятий.pdb
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\obj\x86\Debug\Vulpes0.csproj.AssemblyReference.cache
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\obj\x86\Debug\Vulpes0.Properties.Resources.resources
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\obj\x86\Debug\Vulpes0.csproj.GenerateResource.cache
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\obj\x86\Debug\Vulpes0.csproj.CoreCompileInputs.cache
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\obj\x86\Debug\СервисМероприятий.exe
+C:\Users\kichk\Desktop\Сервис_организации_мероприятий_переделанный\Сервис_организации_мероприятий\obj\x86\Debug\СервисМероприятий.pdb
